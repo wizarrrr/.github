@@ -11,7 +11,7 @@ Wizarr is an open-source initiative focused on enhancing media server management
 
 ## Get Involved
 
-Interested in contributing? Join our community on [Discord](https://discord.gg/NYxwcjCK9x) to get started.
+Interested in contributing? Join our community on [Discord](https://discord.gg/UfQvvz7eXx) to get started.
 
 ## Team
 
@@ -20,7 +20,7 @@ Meet our team [here](https://github.com/orgs/wizarrrr/people).
 ## Stay Connected
 
 - [Website](https://wizarr.dev)
-- [Discord](https://discord.gg/NYxwcjCK9x)
+- [Discord](https://discord.gg/UfQvvz7eXx)
   
 ## License
 
